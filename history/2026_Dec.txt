@@ -1,0 +1,205 @@
+[+] Microsoft Patch Tuesday Stats
+[+] December 2026 Early Security Updates
+[+] Found a total of 764 vulnerabilities
+  [-] 2 Elevation of Privilege Vulnerabilities
+  [-] 0 Security Feature Bypass Vulnerabilities
+  [-] 1 Remote Code Execution Vulnerabilities
+  [-] 0 Information Disclosure Vulnerabilities
+  [-] 0 Denial of Service Vulnerabilities
+  [-] 1 Spoofing Vulnerabilities
+  [-] 0 Edge - Chromium Vulnerabilities
+[+] Found 2 exploited in the wild
+  [-] CVE-2026-139934 - 9.8 - Azure API Management Elevation of Privilege Vulnerability
+  [-] CVE-2026-145693 - 9.3 - Microsoft Exchange Server Spoofing Vulnerability
+[+] Highest Rated Vulnerabilities
+  [-] CVE-2026-103657 - 8.2 - Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service
+  [-] CVE-2026-115490 - 9.1 - TLS client completes a TLS 1.3 handshake without secret keying material
+  [-] CVE-2026-116375 - 9.1 - TLS 1.3 HRR can bypass SNI-based client authentication
+  [-] CVE-2026-124827 - 8.8 - Server-side file-write via RasterField assignment
+  [-] CVE-2026-125130 - 9.1 - OFFIS DCMTK (DICOM Toolkit) Missing Authorization
+  [-] CVE-2026-132092 - 9.8 - Potential SQL injection in range and in lookups
+  [-] CVE-2026-140370 - 8.2 - ImageMagick before 7.1.2-36 Heap Buffer Overflow in MAC Decoder
+  [-] CVE-2026-142952 - 9.8 - accel/ivpu: Defer recovery until probe completes
+  [-] CVE-2026-142956 - 9.8 - iio: trigger: Return an error when the trigger has no free irq
+  [-] CVE-2026-142960 - 9.8 - iio: imu: kmx61: reject duplicate event disable
+  [-] CVE-2026-142961 - 9.8 - iio: humidity: hid-sensor-humidity: Use per-instance callbacks
+  [-] CVE-2026-142962 - 9.8 - iio: gyro: bmg160: reject duplicate event disable
+  [-] CVE-2026-142964 - 9.8 - USB: serial: io_edgeport: fix potential use-after-free on disconnect
+  [-] CVE-2026-142965 - 9.8 - USB: serial: io_edgeport: fix potential fifo corruption
+  [-] CVE-2026-142966 - 9.8 - USB: serial: io_edgeport: fix potential NULL-deref at open
+  [-] CVE-2026-142967 - 9.8 - USB: serial: io_edgeport: fix potential close() use-after-free
+  [-] CVE-2026-142968 - 9.8 - USB: serial: io_edgeport: fix NULL-deref on early status
+  [-] CVE-2026-142970 - 9.8 - USB: serial: sierra: validate URB length in instat callback
+  [-] CVE-2026-142972 - 9.8 - drm/amdgpu: fix the error handling of amdgpu_vm_init_entities()
+  [-] CVE-2026-142974 - 9.8 - w1: w1_therm: leave the slaves of other families alone
+  [-] CVE-2026-142976 - 9.8 - w1: remove the master's files before taking its locks
+  [-] CVE-2026-142978 - 9.8 - w1: ds28e04: use the bus mutex to talk on the bus
+  [-] CVE-2026-142979 - 9.8 - w1: ds2805: use the bus mutex to talk on the bus
+  [-] CVE-2026-142982 - 9.8 - usb: dwc3: gadget: Reject requests to a disabled endpoint
+  [-] CVE-2026-142983 - 9.8 - usb: dwc3: gadget: Recover from End Transfer timeout
+  [-] CVE-2026-142984 - 9.8 - usb: gadget: u_serial: pin ports while TTYs are installed
+  [-] CVE-2026-142985 - 9.8 - usb: gadget: u_serial: fix NULL deref in gs_close() after failed open
+  [-] CVE-2026-142986 - 9.8 - usb: gadget: f_midi: fix UAF race during IN request handling
+  [-] CVE-2026-142988 - 9.8 - usb: xhci: disable the correct slot on alloc_dev failure
+  [-] CVE-2026-142989 - 9.8 - usb: typec: ucsi: Set ucsi->connector before enabling notifications
+  [-] CVE-2026-142992 - 9.8 - USB: serial: oti6858: fix the teardown order in close
+  [-] CVE-2026-142995 - 9.8 - serial: samsung: put the previous baud clock
+  [-] CVE-2026-143000 - 9.8 - serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud
+  [-] CVE-2026-143003 - 9.8 - misc: bcm-vk: fix DMA allocation memory leak
+  [-] CVE-2026-143007 - 9.8 - comedi: ni_660x: don't poll without a DMA channel
+  [-] CVE-2026-143010 - 9.8 - dm-thin: fix data corruption if discard races with regular I/O
+  [-] CVE-2026-143017 - 9.8 - dm zoned: do not reclaim a random zone into another random zone
+  [-] CVE-2026-143019 - 9.8 - dm snapshot: fix discard writing into the next COW chunk
+  [-] CVE-2026-143020 - 9.8 - dm snapshot: split discards on chunk boundaries
+  [-] CVE-2026-143022 - 9.8 - dm persistent data: don't leak bufio buffer if find_leaf fails
+  [-] CVE-2026-143023 - 9.8 - dm persistent data: don't ignore writeback errors
+  [-] CVE-2026-143024 - 9.8 - dm-sysfs: fix misbehavior if kobject_init_and_add fails
+  [-] CVE-2026-143031 - 9.8 - dm log userspace: drop the device reference on error
+  [-] CVE-2026-143032 - 9.8 - smb: client: don't write back through O_DIRECT handles
+  [-] CVE-2026-143035 - 9.8 - smb: client: validate descriptor headers before query result allocation
+  [-] CVE-2026-143042 - 8.1 - smb: client: hold server ref while queueing reconnect work
+  [-] CVE-2026-143045 - 9.8 - smb: client: don't block dying tasks waiting for writeback on fsync
+  [-] CVE-2026-143046 - 9.8 - smb: client: compare owner and group SIDs using their encoded lengths
+  [-] CVE-2026-143047 - 9.8 - smb: client: bound invalid NTLMSSP signature diagnostic
+  [-] CVE-2026-143050 - 9.8 - ovl: reject different lower idmaps on the same fs
+  [-] CVE-2026-143056 - 9.8 - gpio: sodaville: fix use-after-free bug when registering the irqchip
+  [-] CVE-2026-143058 - 9.8 - gpio: brcmstb: fix UAF after IRQ domain setup failure
+  [-] CVE-2026-143061 - 9.8 - wifi: mac80211: bound pending OCB station allocations
+  [-] CVE-2026-143062 - 9.8 - wifi: mac80211: bound pending IBSS station allocations
+  [-] CVE-2026-143068 - 9.8 - wifi: mac80211: drain link readers before stopping removed links
+  [-] CVE-2026-143069 - 9.8 - wifi: mac80211: fix use-after-free when MLO link setup is rolled back
+  [-] CVE-2026-143070 - 9.8 - wifi: cfg80211: preserve mesh A-MSDU lengths when adding mesh headers
+  [-] CVE-2026-143071 - 9.8 - wifi: cfg80211: release rejected nontransmitted BSS reference
+  [-] CVE-2026-143073 - 9.8 - wifi: mac80211_hwsim: ignore non-generic netlink releases
+  [-] CVE-2026-143075 - 9.8 - tracing/probes: Fix BTF bitfield parsing and out-of-bounds buffer write
+  [-] CVE-2026-143081 - 9.8 - sctp: reset stored flag for each association
+  [-] CVE-2026-143082 - 9.8 - sctp: fix I-FORWARD-TSN handling of fragments on other streams
+  [-] CVE-2026-143083 - 9.8 - sctp: avoid requeueing pending control chunks
+  [-] CVE-2026-143084 - 9.8 - sctp: abort unordered partial delivery when its message is skipped
+  [-] CVE-2026-143088 - 9.8 - hwmon: (scmi) Check channel config allocation
+  [-] CVE-2026-143089 - 9.8 - xen/pvcalls: destroy the per-socket workqueue on release
+  [-] CVE-2026-143091 - 9.8 - xen/privcmd: fix double free when an irqfd is shut down twice
+  [-] CVE-2026-143093 - 9.8 - x86/mm: Ensure write visibility during LDT installation
+  [-] CVE-2026-143097 - 9.8 - tpm: flush timeout work outside buffer_mutex to avoid deadlock
+  [-] CVE-2026-143107 - 9.8 - fs/proc: fix the write length returned by proc_sys_call_handler()
+  [-] CVE-2026-143108 - 9.8 - fs/adfs: bound directory entry name length in adfs_fplus_getnext()
+  [-] CVE-2026-143113 - 9.8 - crypto: caam - reject overlong RSA CRT parameters
+  [-] CVE-2026-143118 - 9.8 - Bluetooth: L2CAP: Keep recvmsg from resuming a closed channel
+  [-] CVE-2026-143123 - 9.8 - openvswitch: advance by the real header length in get_ipv6_ext_hdrs()
+  [-] CVE-2026-143127 - 9.8 - NFSv4: Prevent indefinite waits for out-of-order OPEN stateids
+  [-] CVE-2026-143129 - 9.9 - net/sched: act_ife: require a full Ethernet header on egress
+  [-] CVE-2026-143130 - 9.8 - net/sched: act_ife: encode configured zero metadata values
+  [-] CVE-2026-143134 - 9.8 - netfilter: xt_recent: do not call remove_proc_entry() under recent_lock
+  [-] CVE-2026-143135 - 9.8 - netfilter: nf_dup: preserve guard across NFQUEUE reinjection
+  [-] CVE-2026-143136 - 8.1 - net: gro: invalidate frag0 after a pull
+  [-] CVE-2026-143137 - 8.1 - net: gro: do not undo remote checksum offload on merged packets
+  [-] CVE-2026-143141 - 9.8 - gtp: free the skb after handling an echo response
+  [-] CVE-2026-143142 - 9.8 - ipvs: fix protocol data lifetime during namespace teardown
+  [-] CVE-2026-143143 - 9.8 - ipvs: Defer application parent freeing until after RCU readers
+  [-] CVE-2026-143145 - 9.8 - ipv6: fix cached route reuse for control messages
+  [-] CVE-2026-143147 - 9.8 - ipv4: keep XFRM headers out of corked skb lengths
+  [-] CVE-2026-143148 - 9.8 - mptcp: reject DATA_ACKs against a reversed send interval
+  [-] CVE-2026-143150 - 9.8 - tcp: fix request_sock use-after-free during Fast Open accept()
+  [-] CVE-2026-143153 - 9.8 - tcp: free saved_syn after an RCU grace period
+  [-] CVE-2026-143154 - 9.8 - tls: only install push_pending_record for a TX context
+  [-] CVE-2026-143158 - 9.8 - net: bridge: use one headroom snapshot for ND replies
+  [-] CVE-2026-143159 - 9.8 - net/smc: fix link group ownership in handshake abort
+  [-] CVE-2026-143160 - 9.8 - net/smc: fix lgr/lnk lifetime vs diag reader race
+  [-] CVE-2026-143162 - 9.8 - net/mlx5e: SHAMPO, Disable end padding when relaxed ordering is supported
+  [-] CVE-2026-143164 - 9.8 - macsec: reject frames that decapsulate into runt Ethernet frames
+  [-] CVE-2026-143176 - 9.8 - errseq: don't let errseq_check_and_advance() hide later errors
+  [-] CVE-2026-143179 - 9.8 - mmc: omap: synchronize clock timer before disabling fclk
+  [-] CVE-2026-143183 - 9.8 - KEYS: Reject descriptions larger than KEY_MAX_DESC_SIZE
+  [-] CVE-2026-143201 - 9.8 - net: gro: compare skb->protocol in gro_list_prepare()
+  [-] CVE-2026-143204 - 9.8 - tcp: Do not allow buggy transitions between ehash and lhash2.
+  [-] CVE-2026-143207 - 9.8 - net/mlx5e: Block E-Switch mode changes during IPsec policy creation
+  [-] CVE-2026-143208 - 9.8 - net/mlx5e: Fix ipsec core device access during profile changes
+  [-] CVE-2026-143210 - 9.8 - net: skbuff: uncharge trimmed zerocopy frags on error
+  [-] CVE-2026-143212 - 9.8 - net/mlx5: macsec: Don't remove fs_id when adding a rule fails
+  [-] CVE-2026-143216 - 9.8 - wifi: mac80211: mesh: don't linearize SKBs unnecessarily
+  [-] CVE-2026-143217 - 9.8 - ipvlan: make outbound skb headers writable
+  [-] CVE-2026-143219 - 9.8 - net: protect negative destination advice with RCU
+  [-] CVE-2026-143227 - 9.8 - ice: xsk: free stashed Rx frame when cleaning the ring
+  [-] CVE-2026-143228 - 9.8 - i40e: xsk: fix multi-buffer XDP_PASS skb construction
+  [-] CVE-2026-143230 - 9.8 - ice: xsk: do not free in-flight frags on XDP_TX completion
+  [-] CVE-2026-143231 - 9.8 - ice: xsk: fix leaking Rx buffers in multi-buffer path
+  [-] CVE-2026-143232 - 9.8 - i40e: xsk: fix xsk_buff_add_frag() error handling in Rx
+  [-] CVE-2026-143234 - 9.8 - net: skbuff: preserve fclone lifetime when freeing stolen heads
+  [-] CVE-2026-143241 - 9.8 - btrfs: zoned: don't wait for ordered extents in do_zone_finish()
+  [-] CVE-2026-143242 - 9.8 - btrfs: zoned: fix possible UAF in wait_eb_writebacks()
+  [-] CVE-2026-143243 - 9.8 - btrfs: zoned: only change active zone counter on successful (de)activation
+  [-] CVE-2026-143253 - 9.8 - ipv6: Check the Home Address option again before its address is used
+  [-] CVE-2026-143256 - 9.8 - net/mlx5e: IPoIB, Fix QPN lookup race
+  [-] CVE-2026-143257 - 9.8 - locking/osq: Fix unlink queue corruption
+  [-] CVE-2026-143258 - 9.8 - net/mlx5e: TC, Fix double free of branch in failure
+  [-] CVE-2026-143262 - 9.8 - tcp: ipv6: free ireq->ipv6_opt after an RCU grace period
+  [-] CVE-2026-143264 - 9.8 - netfilter: nf_tables: fix memleak when rule deletion fails with hardware offload
+  [-] CVE-2026-143267 - 9.8 - netfilter: bridge: use DEBUG_NET_WARN_ON_ONCE in nf_ct_bridge_refrag()
+  [-] CVE-2026-143269 - 9.8 - tcp: initialize send sequence numbers before deferring TFO
+  [-] CVE-2026-143271 - 9.8 - bonding: fix missing down path on speed/duplex failure after FAIL->UP
+  [-] CVE-2026-143272 - 9.8 - ip6mr: Serialize multicast router socket ownership
+  [-] CVE-2026-143273 - 9.8 - net: 8139cp: keep Rx masked while NAPI is scheduled
+  [-] CVE-2026-143274 - 9.8 - Bluetooth: L2CAP: Clear request identifiers on incoming LE connections
+  [-] CVE-2026-143275 - 9.8 - firmware: cs_dsp: Fix memory leak on cs_dsp_power_up() error path
+  [-] CVE-2026-143277 - 9.8 - ipv4: Call rt_add_uncached_list() if !do_cache in ip_route_input_slow().
+  [-] CVE-2026-143279 - 9.8 - cpufreq: Hold the policy write lock when changing boost state
+  [-] CVE-2026-143284 - 9.8 - nvmet-tcp: limit the connections accepted per work run
+  [-] CVE-2026-143286 - 9.8 - nvmet-auth: keep the old keys if the new ones fail
+  [-] CVE-2026-143289 - 9.8 - ipmr, ip6mr: queue netlink route queries out of band
+  [-] CVE-2026-143292 - 9.8 - tcp: wait for TIME_WAIT teardown before freeing per-netns ehash
+  [-] CVE-2026-143296 - 9.8 - virtio-blk: Fix zone append sector reporting in batched completion
+  [-] CVE-2026-143308 - 9.8 - Bluetooth: validate retained LE Create CIS command length
+  [-] CVE-2026-143319 - 9.8 - Bluetooth: hci_core: Initialize IRK before publication
+  [-] CVE-2026-143322 - 9.8 - ASoC: meson: axg-fifo: request the irq with the clock enabled
+  [-] CVE-2026-143325 - 9.8 - gpio: mpc8xxx: Fix potential use-after-free of IRQ domain
+  [-] CVE-2026-143326 - 9.8 - net: sparx5/lan969x: release the in-flight slot of a stale TX skb
+  [-] CVE-2026-143327 - 9.8 - regulator: qcom_spmi: don't take a sleeping lock in the SAW IPI
+  [-] CVE-2026-143331 - 9.8 - vhost: reject invalid IOTLB update permissions
+  [-] CVE-2026-143335 - 9.8 - vdpa: invalidate DMA mappings before releasing memory
+  [-] CVE-2026-143336 - 9.8 - vdpa_sim: serialize IOTLB updates with dataplane access
+  [-] CVE-2026-143341 - 9.8 - net: stmmac: fix XDP RX buffer DMA sync length
+  [-] CVE-2026-143342 - 9.8 - net: stmmac: fix VLAN tag stripping on short and non-linear RX frames
+  [-] CVE-2026-143345 - 9.8 - net: stmmac: drop split frames on AF_XDP zero-copy RX
+  [-] CVE-2026-143346 - 9.8 - net: stmmac: take ownership of saved RX state at poll entry
+  [-] CVE-2026-143349 - 9.8 - net/mlx5: macsec: free struct mlx5_fs_id after an RCU grace period
+  [-] CVE-2026-143350 - 9.8 - bpf: lwt: Free the skb when bpf_xmit() fails to expand the headroom
+  [-] CVE-2026-143351 - 9.8 - bpf: Check the offset in bpf_skb_generic_{push,pop}()
+  [-] CVE-2026-143352 - 9.8 - bpf: Move the transport header with the moved headers
+  [-] CVE-2026-143353 - 9.8 - bpf: Don't let lwt_in progs call into IPv6 when it is disabled
+  [-] CVE-2026-143354 - 9.8 - bpf: Require BPF_LWT_REROUTE when an lwt_in prog changes the protocol
+  [-] CVE-2026-143357 - 9.8 - bpf: Don't look for the SRH again in the End.BPF helpers
+  [-] CVE-2026-143358 - 9.8 - bpf: Set a dst for test runs of lwt_in progs
+  [-] CVE-2026-143359 - 9.1 - bpf: Reject non-IPv6 packets in BPF_LWT_ENCAP_SEG6
+  [-] CVE-2026-143360 - 9.8 - bpf: Don't let bpf_skb_adjust_room() raise gso_size to GSO_BY_FRAGS
+  [-] CVE-2026-143361 - 9.8 - bpf, cgroup: Keep the skb network offset signed
+  [-] CVE-2026-143362 - 9.8 - bpf: Require prog fd or capability for cgroup detach
+  [-] CVE-2026-143372 - 9.8 - tipc: reject attaching bearer of different media to the same occupied device
+  [-] CVE-2026-143375 - 9.8 - ptp: drain virtual clock sysfs operations before unregistering children
+  [-] CVE-2026-143376 - 9.8 - net: ethernet: mtk_wed: free up rings during detach
+  [-] CVE-2026-143394 - 9.8 - xfrm: zero-initialise km_event in the replay-notify path
+  [-] CVE-2026-143397 - 9.8 - 9p: use fc->net_ns for network namespace in RDMA and socket transports
+  [-] CVE-2026-143399 - 9.8 - udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()
+  [-] CVE-2026-143442 - 8.4 - dmaengine: ste_dma40: Fix event group bounds
+  [-] CVE-2026-143443 - 8.4 - dmaengine: ste_dma40: Fix logical channel bounds check
+  [-] CVE-2026-143467 - 8.8 - vhost: split out-of-order used ring batches at every wrap
+  [-] CVE-2026-143490 - 8.8 - vhost: reject used ring batches larger than the ring
+  [-] CVE-2026-143511 - 8.1 - nvmet: use overflow-safe range checks in the file backend
+  [-] CVE-2026-143551 - 8.8 - RDMA/srpt: widen the indirect RDMA context counters
+  [-] CVE-2026-143553 - 8.8 - RDMA/srpt: bound the indirect descriptor table to the IU
+  [-] CVE-2026-143575 - 9.1 - ipvs: validate cport in received sync records
+  [-] CVE-2026-143582 - 8.1 - mac802154: llsec: reject secured frames with security level 0
+  [-] CVE-2026-143594 - 8.1 - gve: fix RX page refcount overflow from INT_MAX pagecnt_bias
+  [-] CVE-2026-143753 - 8.1 - net/mlx5e: SHAMPO: Do not merge packets with different kTLS RX state
+  [-] CVE-2026-143754 - 8.1 - net: bcm4908_enet: order the TX ring index accesses
+  [-] CVE-2026-143755 - 8.1 - net: bcm4908_enet: publish the buffer address before OWN
+  [-] CVE-2026-143757 - 8.1 - net: bcm4908_enet: fix the TX ring wrap
+  [-] CVE-2026-143770 - 8.1 - Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
+  [-] CVE-2026-145912 - 8.1 - ksmbd: skip metadata-only opens in sharing checks
+  [-] CVE-2026-145918 - 8.8 - ksmbd: pin parent dentries in SMB2 CREATE ACL path
+  [-] CVE-2026-145919 - 8.1 - Bluetooth: L2CAP: Only accept LE responses to outstanding requests
+  [-] CVE-2026-118743 - 9.6 - Microsoft Copilot Elevation of Privilege Vulnerability
+  [-] CVE-2026-133300 - 10.0 - Azure Center for SAP Solutions Remote Code Execution Vulnerability
+  [-] CVE-2026-139934 - 9.8 - Azure API Management Elevation of Privilege Vulnerability
+  [-] CVE-2026-145693 - 9.3 - Microsoft Exchange Server Spoofing Vulnerability
+[+] Found 1 vulnerabilities more likely to be exploited
+  [-] CVE-2026-118743 -- Microsoft Copilot Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-118743
