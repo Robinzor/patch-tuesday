@@ -1,17 +1,325 @@
 [+] Microsoft Patch Tuesday Stats
-[+] December 2026 Early Security Updates
-[+] Found a total of 764 vulnerabilities
-  [-] 2 Elevation of Privilege Vulnerabilities
-  [-] 0 Security Feature Bypass Vulnerabilities
-  [-] 1 Remote Code Execution Vulnerabilities
-  [-] 0 Information Disclosure Vulnerabilities
-  [-] 0 Denial of Service Vulnerabilities
-  [-] 1 Spoofing Vulnerabilities
+[+] December 2026 Security Updates
+[+] Found a total of 2089 vulnerabilities
+  [-] 565 Elevation of Privilege Vulnerabilities
+  [-] 28 Security Feature Bypass Vulnerabilities
+  [-] 394 Remote Code Execution Vulnerabilities
+  [-] 224 Information Disclosure Vulnerabilities
+  [-] 76 Denial of Service Vulnerabilities
+  [-] 27 Spoofing Vulnerabilities
   [-] 0 Edge - Chromium Vulnerabilities
 [+] Found 2 exploited in the wild
   [-] CVE-2026-139934 - 9.8 - Azure API Management Elevation of Privilege Vulnerability
   [-] CVE-2026-145693 - 9.3 - Microsoft Exchange Server Spoofing Vulnerability
 [+] Highest Rated Vulnerabilities
+  [-] CVE-2026-103566 - 8.2 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-109470 - 9.6 - Remote Desktop Client Remote Code Execution Vulnerability
+  [-] CVE-2026-116711 - 8.2 - Windows Hyper-V Remote Code Execution Vulnerability
+  [-] CVE-2026-118155 - 8.8 - Microsoft Exchange Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-118158 - 9.8 - Microsoft Exchange Server Remote Code Execution Vulnerability
+  [-] CVE-2026-118281 - 8.2 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-118743 - 9.6 - Microsoft Copilot Elevation of Privilege Vulnerability
+  [-] CVE-2026-119973 - 8.2 - Windows Hyper-V Remote Code Execution Vulnerability
+  [-] CVE-2026-121666 - 8.1 - Azure CycleCloud Elevation of Privilege Vulnerability
+  [-] CVE-2026-122199 - 8.1 - Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability
+  [-] CVE-2026-122205 - 8.8 - Microsoft Windows Codecs Library Remote Code Execution Vulnerability
+  [-] CVE-2026-122206 - 8.1 - Windows DNS Remote Code Execution Vulnerability
+  [-] CVE-2026-122207 - 8.1 - Windows DNS Remote Code Execution Vulnerability
+  [-] CVE-2026-122208 - 8.8 - Windows App Client for Windows Desktop Remote Code Execution Vulnerability
+  [-] CVE-2026-122215 - 8.2 - Windows Cryptographic Services Remote Code Execution Vulnerability
+  [-] CVE-2026-122217 - 8.1 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-122275 - 8.1 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-122277 - 8.1 - Windows Hyper-V Remote Code Execution Vulnerability
+  [-] CVE-2026-122283 - 8.1 - Windows DNS Elevation of Privilege Vulnerability
+  [-] CVE-2026-122481 - 8.8 - Microsoft Trace Data Helper Remote Code Execution Vulnerability
+  [-] CVE-2026-122505 - 8.8 - Windows EAP-TTLS Remote Code Execution Vulnerability
+  [-] CVE-2026-122539 - 8.8 - Console Window Host Elevation of Privilege Vulnerability
+  [-] CVE-2026-122597 - 8.8 - Internet Explorer Remote Code Execution Vulnerability
+  [-] CVE-2026-122599 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-122600 - 8.8 - Internet Explorer Remote Code Execution Vulnerability
+  [-] CVE-2026-122612 - 8.8 - Windows App Client for Windows Desktop Elevation of Privilege Vulnerability
+  [-] CVE-2026-122613 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-122618 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-122630 - 8.8 - Windows Remote Assistance Remote Code Execution Vulnerability
+  [-] CVE-2026-122632 - 8.2 - Console Window Host Elevation of Privilege Vulnerability
+  [-] CVE-2026-122709 - 8.8 - Windows Media Elevation of Privilege Vulnerability
+  [-] CVE-2026-122732 - 8.8 - Visual Studio Remote Code Execution Vulnerability
+  [-] CVE-2026-122744 - 8.8 - Windows AppX Deployment Service Security Feature Bypass Vulnerability
+  [-] CVE-2026-122767 - 8.8 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-122781 - 8.1 - Windows DHCP Server Remote Code Execution Vulnerability
+  [-] CVE-2026-122783 - 8.0 - Microsoft Teams for Android Elevation of Privilege Vulnerability
+  [-] CVE-2026-122789 - 8.8 - Visual Studio Code Remote Code Execution Vulnerability
+  [-] CVE-2026-122851 - 9.8 - Windows DNS Elevation of Privilege Vulnerability
+  [-] CVE-2026-122879 - 8.1 - Windows DNS Remote Code Execution Vulnerability
+  [-] CVE-2026-122899 - 8.8 - Microsoft Windows Search Component Remote Code Execution Vulnerability
+  [-] CVE-2026-122907 - 8.8 - Windows Shell Remote Code Execution Vulnerability
+  [-] CVE-2026-122917 - 8.1 - Windows DHCP Server Remote Code Execution Vulnerability
+  [-] CVE-2026-122940 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-122941 - 8.1 - Windows DNS Remote Code Execution Vulnerability
+  [-] CVE-2026-122945 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-122975 - 8.1 - Windows DNS Remote Code Execution Vulnerability
+  [-] CVE-2026-124080 - 8.8 - Windows SNMP Service Remote Code Execution Vulnerability
+  [-] CVE-2026-124085 - 8.8 - Windows SNMP Service Remote Code Execution Vulnerability
+  [-] CVE-2026-124095 - 8.8 - Windows DNS Spoofing Vulnerability
+  [-] CVE-2026-124096 - 8.1 - Microsoft Windows Search Component Remote Code Execution Vulnerability
+  [-] CVE-2026-124101 - 8.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-124137 - 8.1 - Windows Deployment Services Remote Code Execution Vulnerability
+  [-] CVE-2026-124139 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-124157 - 8.8 - Windows BitLocker Remote Code Execution Vulnerability
+  [-] CVE-2026-124189 - 8.8 - Web Account Manager Elevation of Privilege Vulnerability
+  [-] CVE-2026-124208 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-124232 - 8.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-124234 - 8.8 - Microsoft SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-124237 - 8.8 - Microsoft SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-124240 - 8.8 - Microsoft SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-124242 - 8.8 - Microsoft SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-125145 - 8.8 - Microsoft Windows Media Foundation Remote Code Execution Vulnerability
+  [-] CVE-2026-125156 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-125488 - 8.8 - Microsoft Windows Media Foundation Remote Code Execution Vulnerability
+  [-] CVE-2026-125548 - 8.1 - Windows Point of Service Remote Code Execution Vulnerability
+  [-] CVE-2026-125554 - 8.1 - NetBIOS Remote Code Execution Vulnerability
+  [-] CVE-2026-125555 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-125558 - 8.8 - Windows PowerShell Remote Code Execution Vulnerability
+  [-] CVE-2026-125567 - 8.8 - Windows PowerShell Remote Code Execution Vulnerability
+  [-] CVE-2026-125568 - 8.6 - Microsoft Defender for Identity Denial of Service Vulnerability
+  [-] CVE-2026-125570 - 9.8 - Microsoft OpenSSH for Windows Remote Code Execution Vulnerability
+  [-] CVE-2026-125602 - 8.1 - Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability
+  [-] CVE-2026-126515 - 8.8 - Windows Imaging Component Remote Code Execution Vulnerability
+  [-] CVE-2026-126516 - 8.8 - Microsoft Graphics Component Remote Code Execution Vulnerability
+  [-] CVE-2026-126528 - 8.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-127961 - 8.8 - Windows SMB Client Elevation of Privilege Vulnerability
+  [-] CVE-2026-127984 - 8.8 - Windows Remote Desktop Services Elevation of Privilege Vulnerability
+  [-] CVE-2026-128005 - 8.1 - Windows Network File System Remote Code Execution Vulnerability
+  [-] CVE-2026-128008 - 8.1 - Windows Internet Information Services Remote Code Execution Vulnerability
+  [-] CVE-2026-128142 - 8.1 - Windows Internet Information Services Remote Code Execution Vulnerability
+  [-] CVE-2026-128149 - 8.8 - Windows Storage Spaces Controller Remote Code Execution Vulnerability
+  [-] CVE-2026-128160 - 8.0 - Windows Remote Assistance Security Feature Bypass Vulnerability
+  [-] CVE-2026-128170 - 8.1 - Windows Internet Information Services Remote Code Execution Vulnerability
+  [-] CVE-2026-128173 - 9.8 - Microsoft Exchange Online Remote Code Execution Vulnerability
+  [-] CVE-2026-128283 - 8.8 - Microsoft Graphics Component Remote Code Execution Vulnerability
+  [-] CVE-2026-128290 - 8.0 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-128304 - 8.1 - Windows Fax and Scan Service Remote Code Execution Vulnerability
+  [-] CVE-2026-129192 - 8.1 - Line Printer Daemon Service (LPD) Remote Code Execution Vulnerability
+  [-] CVE-2026-129193 - 8.8 - Console Window Host Elevation of Privilege Vulnerability
+  [-] CVE-2026-129200 - 8.8 - Windows CNG Key Isolation Service Elevation of Privilege Vulnerability
+  [-] CVE-2026-129203 - 8.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-129204 - 8.8 - Microsoft Office SharePoint Elevation of Privilege Vulnerability
+  [-] CVE-2026-129205 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-129207 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-129209 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-129210 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-129212 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-129213 - 8.1 - Microsoft Office Visio Remote Code Execution Vulnerability
+  [-] CVE-2026-129214 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-129216 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130095 - 9.8 - Microsoft Office Visio Remote Code Execution Vulnerability
+  [-] CVE-2026-130097 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130098 - 9.8 - Microsoft Office Visio Remote Code Execution Vulnerability
+  [-] CVE-2026-130101 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130103 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130105 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130106 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130107 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130108 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130109 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-130110 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130113 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130116 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130117 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130119 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130120 - 8.8 - Microsoft Office Access Remote Code Execution Vulnerability
+  [-] CVE-2026-130122 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130123 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130124 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130125 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130127 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130128 - 8.8 - Microsoft Office Access Remote Code Execution Vulnerability
+  [-] CVE-2026-130129 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130130 - 8.8 - Microsoft Office Access Remote Code Execution Vulnerability
+  [-] CVE-2026-130133 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-130134 - 9.8 - Microsoft Office Visio Remote Code Execution Vulnerability
+  [-] CVE-2026-130135 - 8.8 - Microsoft Office Remote Code Execution Vulnerability
+  [-] CVE-2026-130137 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130140 - 8.8 - Microsoft Office Remote Code Execution Vulnerability
+  [-] CVE-2026-130142 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130145 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130181 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130183 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130189 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130193 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130195 - 8.8 - Microsoft Office SharePoint Elevation of Privilege Vulnerability
+  [-] CVE-2026-130196 - 9.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-130197 - 8.8 - Microsoft Office SharePoint Elevation of Privilege Vulnerability
+  [-] CVE-2026-130198 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130202 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130204 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130205 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130207 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130213 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130215 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130216 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130219 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130220 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130222 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130223 - 8.8 - Azure DevOps Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-130225 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130227 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130228 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-130229 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130232 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130237 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-130238 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130239 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130240 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130244 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130245 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130246 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130248 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130249 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130251 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130252 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130255 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130256 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130257 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130260 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130261 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130265 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130266 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130267 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130268 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130269 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130270 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130271 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130272 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130273 - 8.1 - Microsoft Office Outlook Remote Code Execution Vulnerability
+  [-] CVE-2026-130275 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130277 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130278 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130279 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130281 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130284 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130285 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130286 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-130287 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130288 - 8.8 - Microsoft Office Remote Code Execution Vulnerability
+  [-] CVE-2026-130289 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-130293 - 8.8 - Microsoft Office Remote Code Execution Vulnerability
+  [-] CVE-2026-130314 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-131661 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-131662 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-131664 - 9.8 - Microsoft Exchange Online Remote Code Execution Vulnerability
+  [-] CVE-2026-131676 - 8.8 - Windows App Client for Windows Desktop Elevation of Privilege Vulnerability
+  [-] CVE-2026-132566 - 9.8 - Windows Kerberos Remote Code Execution Vulnerability
+  [-] CVE-2026-132569 - 8.1 - Microsoft Exchange Server Remote Code Execution Vulnerability
+  [-] CVE-2026-132572 - 8.1 - Microsoft Exchange Server Remote Code Execution Vulnerability
+  [-] CVE-2026-132573 - 9.3 - Microsoft Exchange Server Spoofing Vulnerability
+  [-] CVE-2026-132575 - 9.8 - Microsoft Exchange Server Remote Code Execution Vulnerability
+  [-] CVE-2026-132584 - 8.1 - Skype for Business Spoofing Vulnerability
+  [-] CVE-2026-133293 - 8.1 - .NET Remote Code Execution Vulnerability
+  [-] CVE-2026-133300 - 10.0 - Azure Center for SAP Solutions Remote Code Execution Vulnerability
+  [-] CVE-2026-133373 - 8.8 - Microsoft Office Remote Code Execution Vulnerability
+  [-] CVE-2026-133375 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-133380 - 8.8 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-133381 - 8.5 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-133382 - 8.0 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-133383 - 8.0 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-133384 - 8.8 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-133392 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-134071 - 8.8 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-134076 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-134077 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-134081 - 8.8 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-134096 - 8.8 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-134100 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-134102 - 8.8 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-134103 - 8.8 - Microsoft SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-134109 - 8.0 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-134115 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-134121 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-134143 - 8.8 - Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability
+  [-] CVE-2026-134144 - 8.8 - Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability
+  [-] CVE-2026-134160 - 8.8 - Windows Storage Spaces Controller Elevation of Privilege Vulnerability
+  [-] CVE-2026-135314 - 8.8 - Windows Storage Spaces Controller Remote Code Execution Vulnerability
+  [-] CVE-2026-135332 - 9.8 - Microsoft Defender Remote Code Execution Vulnerability
+  [-] CVE-2026-135336 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-135338 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-135344 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-135352 - 9.8 - Microsoft QUIC Remote Code Execution Vulnerability
+  [-] CVE-2026-135353 - 9.8 - Windows OLE Remote Code Execution Vulnerability
+  [-] CVE-2026-135354 - 8.8 - Windows Storage Spaces Controller Elevation of Privilege Vulnerability
+  [-] CVE-2026-136558 - 9.9 - Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability
+  [-] CVE-2026-136561 - 9.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-136562 - 9.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-136576 - 8.8 - Visual Studio Remote Code Execution Vulnerability
+  [-] CVE-2026-137207 - 8.1 - Windows Distributed Transaction Coordinator Remote Code Execution Vulnerability
+  [-] CVE-2026-139915 - 8.8 - Microsoft Management Infrastructure Remote Code Execution Vulnerability
+  [-] CVE-2026-139920 - 8.5 - Microsoft Teams SDK Information Disclosure Vulnerability
+  [-] CVE-2026-139922 - 8.1 - Microsoft QUIC Remote Code Execution Vulnerability
+  [-] CVE-2026-139925 - 8.8 - Visual Studio Remote Code Execution Vulnerability
+  [-] CVE-2026-139931 - 8.8 - Visual Studio Code Remote Code Execution Vulnerability
+  [-] CVE-2026-139932 - 8.2 - Visual Studio Code Security Feature Bypass Vulnerability
+  [-] CVE-2026-139934 - 9.8 - Azure API Management Elevation of Privilege Vulnerability
+  [-] CVE-2026-141571 - 8.8 - Microsoft Office SharePoint Remote Code Execution Vulnerability
+  [-] CVE-2026-141572 - 8.1 - Microsoft Office SharePoint Elevation of Privilege Vulnerability
+  [-] CVE-2026-141581 - 8.8 - Microsoft Office Outlook Remote Code Execution Vulnerability
+  [-] CVE-2026-141582 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-141586 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-141649 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-141650 - 8.8 - Microsoft Office Outlook Remote Code Execution Vulnerability
+  [-] CVE-2026-141652 - 8.8 - Microsoft Office Outlook Remote Code Execution Vulnerability
+  [-] CVE-2026-141653 - 8.8 - Microsoft Office Outlook Remote Code Execution Vulnerability
+  [-] CVE-2026-141656 - 8.8 - Microsoft Office Outlook Remote Code Execution Vulnerability
+  [-] CVE-2026-141657 - 8.8 - Microsoft Office Outlook Remote Code Execution Vulnerability
+  [-] CVE-2026-141659 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-141660 - 8.8 - Microsoft Office Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-141661 - 8.8 - Microsoft Office Visio Remote Code Execution Vulnerability
+  [-] CVE-2026-141662 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-141664 - 8.8 - Microsoft Office Word Remote Code Execution Vulnerability
+  [-] CVE-2026-141665 - 8.8 - Microsoft Office PowerPoint Remote Code Execution Vulnerability
+  [-] CVE-2026-141666 - 9.8 - Windows Imaging Component Remote Code Execution Vulnerability
+  [-] CVE-2026-141667 - 8.8 - Windows Imaging Component Remote Code Execution Vulnerability
+  [-] CVE-2026-141668 - 8.8 - Windows Imaging Component Remote Code Execution Vulnerability
+  [-] CVE-2026-141670 - 8.8 - Windows Imaging Component Remote Code Execution Vulnerability
+  [-] CVE-2026-141671 - 8.8 - Windows Text Shaping Remote Code Execution Vulnerability
+  [-] CVE-2026-141672 - 8.8 - Microsoft Office Remote Code Execution Vulnerability
+  [-] CVE-2026-141674 - 8.8 - Microsoft PowerShell Security Feature Bypass Vulnerability
+  [-] CVE-2026-142657 - 8.8 - Microsoft PowerShell Security Feature Bypass Vulnerability
+  [-] CVE-2026-142658 - 8.8 - PowerShell Remote Code Execution Vulnerability
+  [-] CVE-2026-142659 - 8.8 - PowerShell Elevation of Privilege Vulnerability
+  [-] CVE-2026-142712 - 8.8 - Microsoft Failover Cluster Remote Code Execution Vulnerability
+  [-] CVE-2026-142713 - 8.8 - Microsoft Failover Cluster Remote Code Execution Vulnerability
+  [-] CVE-2026-142730 - 8.8 - Microsoft Windows Codecs Library Remote Code Execution Vulnerability
+  [-] CVE-2026-142732 - 8.8 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-142744 - 8.8 - SQL Server ODBC driver Remote Code Execution Vulnerability
+  [-] CVE-2026-142747 - 8.1 - Windows DNS Remote Code Execution Vulnerability
+  [-] CVE-2026-142748 - 9.8 - .NET Framework Remote Code Execution Vulnerability
+  [-] CVE-2026-142758 - 8.0 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-142759 - 8.0 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-142761 - 8.5 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-142762 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-142763 - 8.0 - SQL Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-144354 - 8.8 - SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-144359 - 8.2 - Visual Studio Elevation of Privilege Vulnerability
+  [-] CVE-2026-144362 - 8.1 - Visual Studio Remote Code Execution Vulnerability
+  [-] CVE-2026-144368 - 8.0 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-144369 - 8.0 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-144371 - 9.0 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-145312 - 8.8 - Windows Fax Compose Form Remote Code Execution Vulnerability
+  [-] CVE-2026-145323 - 8.8 - Windows Redirected Drive Buffering Remote Code Execution Vulnerability
+  [-] CVE-2026-145330 - 8.2 - Windows Hyper-V Elevation of Privilege Vulnerability
+  [-] CVE-2026-145335 - 8.8 - Remote Desktop Client Remote Code Execution Vulnerability
+  [-] CVE-2026-145693 - 9.3 - Microsoft Exchange Server Spoofing Vulnerability
+  [-] CVE-2026-145700 - 9.8 - Microsoft Intune Remote Code Execution Vulnerability
+  [-] CVE-2026-145706 - 8.8 - Microsoft Excel Remote Code Execution Vulnerability
+  [-] CVE-2026-44816 - 9.9 - Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability
+  [-] CVE-2026-45493 - 9.9 - Microsoft Identity manager (MIM) Remote Code Execution Vulnerability
+  [-] CVE-2026-45590 - 8.8 - Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability
+  [-] CVE-2026-67634 - 8.8 - Microsoft SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-67640 - 8.8 - Microsoft SQL Server Remote Code Execution Vulnerability
+  [-] CVE-2026-70002 - 8.1 - Remote Desktop Services Remote Code Execution Vulnerability
+  [-] CVE-2026-70061 - 8.1 - Windows iSCSI Remote Code Execution Vulnerability
+  [-] CVE-2026-84002 - 8.1 - Microsoft Project Server Elevation of Privilege Vulnerability
+  [-] CVE-2026-96240 - 9.9 - Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability
   [-] CVE-2026-103657 - 8.2 - Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service
   [-] CVE-2026-115490 - 9.1 - TLS client completes a TLS 1.3 handshake without secret keying material
   [-] CVE-2026-116375 - 9.1 - TLS 1.3 HRR can bypass SNI-based client authentication
@@ -197,9 +505,47 @@
   [-] CVE-2026-145912 - 8.1 - ksmbd: skip metadata-only opens in sharing checks
   [-] CVE-2026-145918 - 8.8 - ksmbd: pin parent dentries in SMB2 CREATE ACL path
   [-] CVE-2026-145919 - 8.1 - Bluetooth: L2CAP: Only accept LE responses to outstanding requests
-  [-] CVE-2026-118743 - 9.6 - Microsoft Copilot Elevation of Privilege Vulnerability
-  [-] CVE-2026-133300 - 10.0 - Azure Center for SAP Solutions Remote Code Execution Vulnerability
-  [-] CVE-2026-139934 - 9.8 - Azure API Management Elevation of Privilege Vulnerability
-  [-] CVE-2026-145693 - 9.3 - Microsoft Exchange Server Spoofing Vulnerability
-[+] Found 1 vulnerabilities more likely to be exploited
+[+] Found 43 vulnerabilities more likely to be exploited
+  [-] CVE-2026-116709 -- Windows Hyper-V Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-116709
+  [-] CVE-2026-118284 -- Windows Hyper-V Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-118284
   [-] CVE-2026-118743 -- Microsoft Copilot Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-118743
+  [-] CVE-2026-122200 -- Windows Hyper-V Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122200
+  [-] CVE-2026-122203 -- Windows Hyper-V Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122203
+  [-] CVE-2026-122209 -- Windows Hyper-V Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122209
+  [-] CVE-2026-122215 -- Windows Cryptographic Services Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122215
+  [-] CVE-2026-122272 -- Windows Hyper-V Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122272
+  [-] CVE-2026-122273 -- Windows App Client for Windows Desktop Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122273
+  [-] CVE-2026-122284 -- Windows Update Stack Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122284
+  [-] CVE-2026-122514 -- Windows Kernel Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122514
+  [-] CVE-2026-122819 -- Servicing Stack Updates Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122819
+  [-] CVE-2026-122849 -- Windows Kernel Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122849
+  [-] CVE-2026-122904 -- HTTP.sys Information Disclosure Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122904
+  [-] CVE-2026-122916 -- Windows Narrator Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122916
+  [-] CVE-2026-122920 -- Windows Kernel Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-122920
+  [-] CVE-2026-125144 -- Windows Isolation Session Service Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-125144
+  [-] CVE-2026-125152 -- Windows CoreShell Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-125152
+  [-] CVE-2026-125494 -- Windows AppX Deployment Service Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-125494
+  [-] CVE-2026-125524 -- Microsoft OneDrive Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-125524
+  [-] CVE-2026-125526 -- Windows Shell Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-125526
+  [-] CVE-2026-125557 -- Windows Installer Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-125557
+  [-] CVE-2026-125611 -- Windows Hyper-V Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-125611
+  [-] CVE-2026-127936 -- Windows NTFS Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-127936
+  [-] CVE-2026-127956 -- Windows TCP/IP Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-127956
+  [-] CVE-2026-128000 -- Windows Kernel Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-128000
+  [-] CVE-2026-128272 -- Windows Hyper-V Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-128272
+  [-] CVE-2026-128276 -- Servicing Stack Updates Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-128276
+  [-] CVE-2026-130134 -- Microsoft Office Visio Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-130134
+  [-] CVE-2026-130196 -- Microsoft Office SharePoint Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-130196
+  [-] CVE-2026-130243 -- Microsoft Authenticator Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-130243
+  [-] CVE-2026-132569 -- Microsoft Exchange Server Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-132569
+  [-] CVE-2026-135353 -- Windows OLE Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-135353
+  [-] CVE-2026-136561 -- Microsoft Office SharePoint Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-136561
+  [-] CVE-2026-136562 -- Microsoft Office SharePoint Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-136562
+  [-] CVE-2026-136582 -- Windows Installer Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-136582
+  [-] CVE-2026-137217 -- Servicing Stack Updates Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-137217
+  [-] CVE-2026-142748 -- .NET Framework Remote Code Execution Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-142748
+  [-] CVE-2026-144365 -- Windows Hyper-V Information Disclosure Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-144365
+  [-] CVE-2026-144366 -- Windows Hyper-V Information Disclosure Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-144366
+  [-] CVE-2026-144367 -- Windows Hyper-V Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-144367
+  [-] CVE-2026-144368 -- Windows Hyper-V Elevation of Privilege Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-144368
+  [-] CVE-2026-145321 -- Windows WinHTTP Spoofing Vulnerability - https://www.cve.org/CVERecord?id=CVE-2026-145321
